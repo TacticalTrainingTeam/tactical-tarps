@@ -25,7 +25,7 @@ params [["_object", objNull, [objNull]]];
 
 private _itemClassname = _object getVariable [QGVAR(sourceItem), ""];
 
-if (isNull _object || {_itemClassname == ""} || {!(_itemClassname in GVAR(zenDeployableConfigs))}) exitWith {};
+if (isNull _object || _itemClassname == "" || {!(_itemClassname in GVAR(zenDeployableConfigs))}) exitWith {};
 
 private _config = GVAR(zenDeployableConfigs) get _itemClassname;
 
